@@ -1,16 +1,5 @@
-Great — you’ve got everything you need to publish this project on GitHub:  
-✔ your **Power BI dashboard**  
-✔ the **project description** (from your slides)  
-✔ the **raw datasets** (Details.csv + Orders.csv)
 
-What you’re missing is a **clean, professional README.md** that explains the project, the data, the insights, and how someone can reproduce your dashboard. I’ll build that for you now.
-
-Below is a **ready‑to‑upload GitHub README** written in a polished, data‑analytics style.  
-You can copy‑paste it directly into your repository.
-
----
-
-# 📊 **Supermarket Sales Analysis & Power BI Dashboard**
+# 📊 **Store Sales Analysis & Power BI Dashboard**
 
 ## 📁 **Project Overview**
 This project analyzes supermarket sales data to uncover trends, customer behavior, and product performance. Using **Power BI**, I built an interactive dashboard that provides insights into sales, profit, customer segments, payment modes, and geographic distribution.
